@@ -1,5 +1,7 @@
-Here are some of the basics of t
+This page will give you a basic idea of the considerations needed for this app. 
+
 ## Considerations
+Here are some of the basics design considerations:
 
 **The initial version of this application will target the folling actors:**
 - Individuals, installing the mobile aplication, self identifying, input basic medic information (not transmitted) ,  and generating the "contact" information. 
