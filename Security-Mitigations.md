@@ -12,14 +12,15 @@ A third column is included for pointing at the negative impact the mitigation co
 | | Delay data synchronization | Can make response to an epidemic focus slower  |
 | | Ephemeral tokens | Can make tracing models complicate or impossible |
 | | Consent based tracking | If there are enough people that opt out, the tracking performance declines  |
-| Commercial exploitation  | Apply or adapt current privacy regulation to the information treated by the application | The existing or new regulation can hinder of totally deny the possibility of deploying the application in certain legal frameworks |
+| **Commercial exploitation ** | Apply or adapt current privacy regulation to the information treated by the application | The existing or new regulation can hinder of totally deny the possibility of deploying the application in certain legal frameworks |
 | | Audit business for personal seeking beacons | Depending of how widespread is this problem is, the audit might be fruitless |
 | | Blacklist contacts (beacon adblock?) | Can be further exploited to blacklist real beacons for bad purposes, given that contact beacons are cheap to build, it can become a cat and mouse game |
-| Foreign actors  | Apply current cyber espionage rules and methods | Can leave the system open to internal mass surveillance, via back doors justified by security |
+| **Foreign actors ** | Apply current cyber espionage rules and methods | Can leave the system open to internal mass surveillance, via back doors justified by security |
 | | In country customization | Can leave the system open to internal mass surveillance, via back doors justified by security or can diminish the security if a bad job is done |
-| False information  | Punish false reports | Can lead to less real reports, can be used also a tool to punish somehow by setting a false report |
+| **False information ** | Punish false reports | Can lead to less real reports, can be used also a tool to punish somehow by setting a false report |
 | Attack vector  | Use established industry tools | Commercial and legal ties to the application can make the development complex |
 | | Use exclusively open source| Can make overwork necessary in order to reconstruct existing commercial modules, can fragment the development as no open governance of the application is yet established  |
-| Rule enforcing tool  | Break the relation between identity and the application | Can make tracing hard or impossible |
+| **Rule enforcing tool ** | Break the relation between identity and the application | Can make tracing hard or impossible |
+| | Integrate mechanism to avoid or denounce inappropriate uses of the tool | The solution space is still unclear, so the mechanism might or might not be correct |
 
 
