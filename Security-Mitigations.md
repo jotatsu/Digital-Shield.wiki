@@ -5,7 +5,7 @@ A third column is included for pointing at the negative impact the mitigation co
 | Concern | Mitigation | Balance |
 | ------------- | ------------- | ------------- |
 | **Mass surveillance**  | Expire and delete old data | Long term studies  |
-| | No central repository | System might not cause an impact on an epidemiological level |
+| | No central repository | System might not cause an impact on an epidemiological level, limited scope of action |
 | | Computationally expensive to calculate traces | Higher resource need, rate limit on volume tracing  |
 | | Traces request must be open to audit| Individual secrecy might be reduced, as the trace request might leak directly or indirectly private subject information|
 | | Push for regulation of the period of time the application is required and the legal framework it operates from| Application gets tied to political debate and national security concerns, this could limit the usage and deployment of the application|
