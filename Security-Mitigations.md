@@ -22,6 +22,7 @@ A third column is included for pointing at the negative impact the mitigation co
 | | Distributed Merkle tree like approach | Could require a secondary POW or POS mechanism to maintain congruence  |
 | **Attack vector**  | Use established industry tools | Commercial and legal ties to the application can make the development complex |
 | | Use exclusively open source| Can make overwork necessary in order to reconstruct existing commercial modules, can fragment the development as no open governance of the application is yet established  |
+| | Open security audits| Can slow down the roll out of the tool, as necessary and recommended as they are |
 | **Rule enforcing tool** | Break the relation between identity and the application | Can make tracing hard or impossible |
 | | Integrate mechanism to avoid or denounce inappropriate uses of the tool | The solution space is still unclear, so the mechanism might or might not be correct | 
 
