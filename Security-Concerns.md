@@ -4,7 +4,7 @@ This is a list of possible security threats that a solution looking for contact 
 
 * **Individual surveillance**: Give  this tools keeps a history of person physical proximity contacts and probably geolocations different governments entities and police enforcement, companies or individuals could try to use this data a way to pinpoint where a person has been and what people are nearby. An schema where static beacons are put in strategic locations can help to trace people with great precision, even if geolocation data is not captured by the application.  If other medical information is contained in the application, like comorbidities, this information can be used to extort or shame targeted individuals. 
 
-* **Hard identification tool complement**: Countries are already deploying hard ID tools that correlate the identity of the individual with biometric, token and behavioral based methods. Even if this tools keeps the privacy concern in check, it can be used in conjunction with the other tools to give a better picture of an individual. 
+* **Hard identification tool complement**: Countries are already deploying hard ID tools that correlate the identity of the individual with biometric, token and behavioral based data. Even if this tools keeps the privacy concern in check, it can be used in conjunction with the other tools to give a better picture of an individual. 
 
 * **Commercial exploitation**. One of the principles of the application is to broadcast identity in proximity. Many commercial scenarios could be made to exploit this kind of information in order to gain knowledge of consumer identity, preference and behaviors with or without consent. 
 
