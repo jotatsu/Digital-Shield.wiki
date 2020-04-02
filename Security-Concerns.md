@@ -1,4 +1,4 @@
-This is a list of possible security threats that a solution looking for contact tracing will probably face or create. 
+This is a list of possible security threats that a solution looking for contact tracing will probably face or create. As a first principle on security you must assume this list is not comprehensive.
 
 * **Mass surveillance**: A tool instituted for the following the coronavirus or other infectious diseases  can be used by governments, local or foreign, by the simple act of marking contacts a governments can do lawful and unlawful data correlation of individuals. If positional data is added to the mix it can turn into a weapon for those in power to do press suppression , protest control, follow political opponents,etc. The contact trace tool can also help to "normalize" the use of this kinds of tool, under the guise of public health necessity. 
 
