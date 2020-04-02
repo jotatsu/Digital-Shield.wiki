@@ -4,16 +4,22 @@ A third column is included for pointing at the negative impact the mitigation co
 
 | Concern | Mitigation | Balance |
 | ------------- | ------------- | ------------- |
-| Mass surveillance  | Expire and delete old data | Long term studies  |
+| **Mass surveillance**  | Expire and delete old data | Long term studies  |
 | | Computationally expensive to calculate traces | Higher resource need, rate limit on volume tracing  |
-| | Traces request must be open to auditable | Individual secrecy might be reduced|
+| | Traces request must be open to audit| Individual secrecy might be reduced, as the trace request might leak directly or indirectly private subject information|
 | | Push for regulation of the period of time the application is required and the legal framework it operates from| Application gets tied to political debate and national security concerns, this could limit the usage and deployment of the application|
-| Individual surveillance  | Delay data synchronization | Can make response to an epidemic focus slower  |
+| **Individual surveillance**  | Delay data synchronization | Can make response to an epidemic focus slower  |
 | | Delay data synchronization | Can make response to an epidemic focus slower  |
-| Commercial exploitation  | Contenido de la celda  | Contenido de la celda  |
-| Foreign actors  | Contenido de la celda  | Contenido de la celda  |
-| False information  | Contenido de la celda  | Contenido de la celda  |
-| Attack vector  | Contenido de la celda  | Contenido de la celda  |
-| Rule enforcing tool  | Contenido de la celda  | Contenido de la celda  |
+| | Ephemeral tokens | Can make tracing models complicate or impossible |
+| | Consent based tracking | If there are enough people that opt out, the tracking performance declines  |
+| Commercial exploitation  | Apply or adapt current privacy regulation to the information treated by the application | The existing or new regulation can hinder of totally deny the possibility of deploying the application in certain legal frameworks |
+| | Audit business for personal seeking beacons | Depending of how widespread is this problem is, the audit might be fruitless |
+| | Blacklist contacts (beacon adblock?) | Can be further exploited to blacklist real beacons for bad purposes, given that contact beacons are cheap to build, it can become a cat and mouse game |
+| Foreign actors  | Apply current cyber espionage rules and methods | Can leave the system open to internal mass surveillance, via back doors justified by security |
+| | In country customization | Can leave the system open to internal mass surveillance, via back doors justified by security or can diminish the security if a bad job is done |
+| False information  | Punish false reports | Can lead to less real reports, can be used also a tool to punish somehow by setting a false report |
+| Attack vector  | Use established industry tools | Commercial and legal ties to the application can make the development complex |
+| | Use exclusively open source| Can make overwork necessary in order to reconstruct existing commercial modules, can fragment the development as no open governance of the application is yet established  |
+| Rule enforcing tool  | Break the relation between identity and the application | Can make tracing hard or impossible |
 
 
