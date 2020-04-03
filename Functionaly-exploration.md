@@ -12,6 +12,8 @@ The following are functionalities that are either required or desired about cont
 
 - **Good practices reminder**: This tool could also be used to remind the person to be proactive in the prevention of infection, by wearing a mask, washing hands and avoiding crowded areas (the application can detect "crowded").
 
+- **Smart objects integration:** Many devices are available at the moment that can help trace the user temperature, heart rate and blood oxygenation. Integrating the information of such devices could help to monitor the person before, during and after the disease.
+
 - **Policy reminder**: Although this is a dangerous orientation of the tool, the tool can help to remind persons of the proper preventive measures they should take. For example a positive case should be avoiding spreading the virus by self- quarantining during the onset of the contagious period. 
 
 - **Public health dashboard**: Given that this tool will have detailed information of the health status of a good part of the population, a health dashboard could be available to health authorities to monitor the pandemic advance. On this the clarity should be made that only the individual with an active case or those on risk of developing a case should be on the radar, not everyone at all moments. 
