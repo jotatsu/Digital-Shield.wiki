@@ -1,0 +1,1 @@
+The following are functionalities that are either required or desired about contact tracing applications. 
