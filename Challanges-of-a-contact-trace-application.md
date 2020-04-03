@@ -2,6 +2,12 @@ There are a number of challenges that a contact tracing application might overco
 
 * **Widespread usage:** Although the models and the research suggest 100% of the population is not necessary for reaching a high impact on the fight of the pandemic, a sizable percent will be required to work as intended. 
 
+* **A person is not a smartphone:**  An smartphone is not a hard personal identification tool, even with the penetration of that technology some people might have more than one smartphone or none at all. More so, an smartphone owner is not required to hold it at all moments and places. This will blind the application to cases not registered. 
+
+* **Legitimacy:** Depending if the tool is created by governments or private groups, the tool can be seen as spy tool for many citizen. Translating technical transparency to general public tend to be an arduous task in the best circumstances. Any incident indicating bad faith usage, false positives, false negatives or security incidents can hinder the spread and usage of the application.  
+
+* **Cross national usage:** Given that the virus has acquired pandemic status, if the countries were to resume international movement of passengers in any important capacity, any application should be able to function in the origin, during the transport and in the destiny, in order to help trace contacts across countries. Legal and security concerns are to be clear internationally on what information is shared, how and what responsibility each country holds in this regard. 
+
 * **Security and privacy concerns:** Security and privacy concerns are address in it own [Security Concerns](https://github.com/jotatsu/Digital-Shield/wiki/Security-Concerns) and [Security Mitigations](https://github.com/jotatsu/Digital-Shield/wiki/Security-Mitigations) 
 
 * **Contact protocol fragmentation:** As many projects around the world are trying to develop the same kind of application, protocol fragmentation can be created. This would mean different application would not detect each other, or if they detect, the way they record such event is incompatible, and contact trace could not be possible between those two persons. 
