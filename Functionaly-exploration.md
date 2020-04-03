@@ -1,1 +1,19 @@
 The following are functionalities that are either required or desired about contact tracing applications. 
+
+- **Contact detection method**: An automated, privacy oriented contact method should be provided. The method should also be as widely and standard as possible with the minimum impact. Bluetooth and geolocation based techniques seems to be candidates on this area. 
+
+- **Contact trace method**: A way of detecting close contacts in a period of time once a positive case is diagnosed. The application in a distributed and/or centralized way should be capable of tracing the contact assessing the probable risk a person in the contact chain has also contracted the virus. 
+
+- **Geo tracing method**: Even if the virus doesn't highly correlate to geographical location, such information can be helpful for health authorities and the medical  detectives in order to improve public health measures. 
+
+- **Reporting Health status**: The application could have simple questionnaires in the before, during and after infection periods for a person. By asking questions related comorbidities an early risk assessment can be done on the patient. By tracking early symptoms it can help to detect cases and improve the chances of early intervention in case is required. Finally a post recovery tracking could help to better characterize the virus reaction. 
+
+- **Official Health status**: Given an official diagnose via test, the application can help keep track of what persons acquired the virus and what persons recovered and are most probably immune. With this a better epidemiological profile can be created and countries can asses the risk and strategies on the long term. This information is also invaluable as research data, if the correct steps are taken in order to anonymize the data. 
+
+- **Good practices reminder**: This tool could also be used to remind the person to be proactive in the prevention of infection, by wearing a mask, washing hands and avoiding crowded areas (the application can detect "crowded").
+
+- **Policy reminder**: Although this is a dangerous orientation of the tool, the tool can help to remind persons of the proper preventive measures they should take. For example a positive case should be avoiding spreading the virus by self- quarantining during the onset of the contagious period. 
+
+- **Public health dashboard**: Given that this tool will have detailed information of the health status of a good part of the population, a health dashboard could be available to health authorities to monitor the pandemic advance. On this the clarity should be made that only the individual with an active case or those on risk of developing a case should be on the radar, not everyone at all moments. 
+
+- **Research tool** Given the amount of health information this application could gather, proper anonymized data could be invaluable for researchers of this and future pandemics. 
