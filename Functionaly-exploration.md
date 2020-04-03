@@ -22,4 +22,6 @@ The following are functionalities that are either required or desired about cont
 
 - **Public health dashboard**: Given that this tool will have detailed information of the health status of a good part of the population, a health dashboard could be available to health authorities to monitor the pandemic advance. On this the clarity should be made that only the individual with an active case or those on risk of developing a case should be on the radar, not everyone at all moments. 
 
-- **Research tool** Given the amount of health information this application could gather, proper anonymized data could be invaluable for researchers of this and future pandemics. 
+- **Audit Events:** Given that events relating to public health and private information are produced by the application, a way of auditing the events by all actors can be made, as to analyse events according to health care, local authorities or individuals. 
+
+- **Research tool:** Given the amount of health information this application could gather, proper anonymized data could be invaluable for researchers of this and future pandemics. 
