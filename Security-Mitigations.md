@@ -13,6 +13,7 @@ A third column is included for pointing at the negative impact the mitigation co
 | | Ephemeral tokens | Can make tracing models complicate or impossible |
 | | Consent based tracking | If there are enough people that opt out, the tracking performance declines  |
 | | PKI based security | It requires a massive utilization of centralized trust chains, could create fragmentation at Root Certificate and trust levels |
+| | Lower geolocation precision | Can lead to the increase in false positive and negatives during the case tracing, depending of how much lower the geolocation resolution is (1, 10, 100, 1000 meters blocks) |
 | **Commercial exploitation** | Apply or adapt current privacy regulation to the information treated by the application | The existing or new regulation can hinder of totally deny the possibility of deploying the application in certain legal frameworks |
 | | Audit business for personal seeking beacons | Depending of how widespread is this problem is, the audit might be fruitless |
 | | Blacklist contacts (beacon adblock?) | Can be further exploited to blacklist real beacons for bad purposes, given that contact beacons are cheap to build, it can become a cat and mouse game |
